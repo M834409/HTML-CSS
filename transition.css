@@ -1,0 +1,23 @@
+#btn{
+    /*border: 2px soild violet;*/
+    width: 100px;
+    height: 100px;
+    /*transition: transform 2s ease 3s;*/
+    }
+#btn1:hover{
+    /*transform: skew(500deg);*/
+    animation: color 3s ease 3s 2 normal;
+}
+#btn1{
+    background-color: aqua;
+    color: black;
+}
+@keyframes color {
+    0%{
+        background-color: bisque;
+    }
+    100%{
+        background-color: blue;
+    }
+    
+}
